@@ -9,3 +9,7 @@ Welcome to the design_pattern wiki!
 
 
 - [x] Factory Method
+
+
+# Reference
+https://github.com/faif/python-patterns
